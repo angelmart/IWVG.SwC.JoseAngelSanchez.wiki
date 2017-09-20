@@ -6,4 +6,4 @@
   Por ejemplo:
   Para el usuario alberto oliva la función devolverá el String "alberto OLIVA"
 
-  Las prácticas a seguir en el desarrollo se pueden consultar en esta [sección](../Pautas-a-seguir)
+  Las prácticas a seguir en el desarrollo se pueden consultar en esta [sección](..wiki/Pautas-a-seguir)
