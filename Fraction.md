@@ -1,6 +1,6 @@
 ### funcionalidades a implementar
 * #### Fracciones Equivalentes.
-  Implementar el método isEquivalente que devuelva si una fracción es o no equivalente. Realizar los test necesarios para comprobar el correcto funcionamiento de esta mejora.
+  Implementar el método isEquivalente que devuelva si dos fracciones son equivalentes. Realizar los test necesarios para comprobar el correcto funcionamiento de esta mejora.
 
   Nota: Dos fracciones son equivalentes cuando el producto de extremos es igual al producto de medios.
 
@@ -16,6 +16,6 @@
 * #### Fracción Decimal.
   Implementar el método isDecimal que devuelva si una fracción es decimal . Realizar los test necesarios para comprobar el correcto funcionamiento de esta mejora.
 
-  Nota: Las fracciones unitarias son aquellas cuyo numerador es igual al denominador.
+  Nota: Una Fracción decimal es una fracción en la cual el denominador es una potencia de diez (como 10, 100, 1000, etc.).
 
   Las prácticas a seguir en el desarrollo se pueden consultar en esta [sección](../wiki/Pautas-a-seguir)
